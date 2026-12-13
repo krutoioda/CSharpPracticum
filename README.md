@@ -1,0 +1,3 @@
+# CSharpPracticum
+
+Практикум по C#
