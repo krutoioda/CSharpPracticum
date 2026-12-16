@@ -54,3 +54,28 @@ git log --graph --oneline --all
 ### What I learned
 
 Конфликт возникает, когда две ветки меняют одну и ту же строку. Git помечает обе версии маркерами, нужно оставить правильный текст, сделать add и commit.
+
+## Task 35 - Branches and PR
+
+### Commands
+
+```
+git add .gitignore .editorconfig
+git commit -m "chore: add gitignore and editorconfig"
+git checkout -b feature/task-35
+git push -u origin feature/task-35
+# Pull Request feature/task-35 -> main, squash-merge на GitHub
+git checkout main
+git pull
+git checkout -b feature/rebase-demo
+git rebase -i HEAD~3
+git log --oneline
+```
+
+### PR link
+
+(вставить ссылку на Pull Request)
+
+### Rebase result (git log --oneline)
+
+(вставить вывод после rebase)
