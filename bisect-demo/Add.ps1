@@ -1,1 +1,1 @@
-function Add($a, $b) { $a + $b }
+function Add($a, $b) { $a - $b }
